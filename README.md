@@ -9,7 +9,6 @@ An original, lightweight, offline cybersecurity SOC simulation. Play as an analy
 3. Double-click index.html OR PLAY_WINDOWS.bat. Open with Chrome or Edge.
 4. Choose Start training (untimed) or Timed challenge.
 
-No Unity, dedicated GPU, server, database installation, npm packages, internet or Python required. Designed for a 13th-generation Core i3 / 8 GB RAM / Intel UHD laptop. Actual performance varies; the project has not been benchmarked on that hardware. It uses simple DOM/CSS rendering and small data files rather than 3D graphics.
 
 ## Features
 
